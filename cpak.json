@@ -4,7 +4,7 @@
   "name": "Transmission",
   "description": "Download and share files over BitTorrent.",
   "version": "4.1.1",
-  "image": "ghcr.io/containerpak/transmission@sha256:ce3d6cdb60d84aae9a946ce41bd74a0de2643d4f8dc34269f7b87bdc475f022a",
+  "image": "ghcr.io/containerpak/transmission@sha256:4f2cd918458109e9b712ced8288764d3ebc07645947216ba824604ed80b2e410",
   "binaries": [
     "/usr/bin/transmission-gtk"
   ],
